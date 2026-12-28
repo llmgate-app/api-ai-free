@@ -48,7 +48,7 @@
 | Gemini 3.5 Flash Lite | $0.068 → $0.584 | $0.30 → $2.50 | **77%** |
 | GPT-6 Luna | $0.031 → $0.156 | $0.10 → $0.50 | **69%** |
 
-*参考价格更新于 2026-12-28，按当前汇率由 credit 换算；降幅按输入价格计算。完整 50+ 模型的实时价格及 VND 换算请查看 [llmgate.app/models](https://llmgate.app/models)。*
+*参考价格更新于 2026-12-28，按当前汇率由 credit 换算；降幅按输入与输出价格平均计算。完整 50+ 模型的实时价格及 VND 换算请查看 [llmgate.app/models](https://llmgate.app/models)。*
 
 ## 🔧 一个 Key，全部模型
 
@@ -100,7 +100,7 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-- **OpenAI 兼容：** 将 `base_url` 改为 `https://llmgate.app/v1`，现有 SDK/工具（LangChain、Cursor、Cline 等）无需修改。
+- **OpenAI 兼容：** 将 `base_url` 改为 `https://llmgate.app/v1`（美国区域可用 `https://us.llmgate.app/v1`），现有 SDK/工具（LangChain、Cursor、Cline 等）无需修改。
 - **Anthropic：** 设置 `ANTHROPIC_BASE_URL=https://llmgate.app`。
 - **Gemini 原生：** 调用 `/v1beta/models/{model}:generateContent`。
 

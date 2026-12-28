@@ -48,7 +48,7 @@ New accounts registered with Gmail get **1–5 trial credits (up to 5,000 ₫)**
 | Gemini 3.5 Flash Lite | $0.068 → $0.584 | $0.30 → $2.50 | **77%** |
 | GPT-6 Luna | $0.031 → $0.156 | $0.10 → $0.50 | **69%** |
 
-*Reference prices as of 2026-12-28, converted from credits at the current rate; savings shown on input price. See live prices and VND conversion for all 50+ models at [llmgate.app/models](https://llmgate.app/models).*
+*Reference prices as of 2026-12-28, converted from credits at the current rate; savings averaged across input and output prices. See live prices and VND conversion for all 50+ models at [llmgate.app/models](https://llmgate.app/models).*
 
 ## 🔧 One key, every model
 
@@ -100,7 +100,7 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-- **OpenAI-compatible:** set `base_url` to `https://llmgate.app/v1`, keep your existing SDK/tool (LangChain, Cursor, Cline, ...).
+- **OpenAI-compatible:** set `base_url` to `https://llmgate.app/v1` (or `https://us.llmgate.app/v1` for the US region), keep your existing SDK/tool (LangChain, Cursor, Cline, ...).
 - **Anthropic:** set `ANTHROPIC_BASE_URL=https://llmgate.app`.
 - **Gemini native:** use `/v1beta/models/{model}:generateContent`.
 
